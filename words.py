@@ -24,4 +24,3 @@ for word in word_bank:
     level = int(3)
   words.append({"word":word, "level":level})
 
-print(words)
