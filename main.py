@@ -73,6 +73,5 @@ def hangman(): # main game - logic
     print("You guessed the word correctly. You won!")
 
     
- 
 hangman()
 
