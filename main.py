@@ -70,7 +70,7 @@ def hangman(): # main game - logic
   if word_set:
     print("Out of lives. You lost!")
   else:
-    print("You guess the word correctly. You won!")
+    print("You guessed the word correctly. You won!")
 
     
  
